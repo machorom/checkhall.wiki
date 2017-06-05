@@ -14,8 +14,10 @@ https://console.firebase.google.com/
 
 
 
-Push 발송 
-https://fcm.googleapis.com/fcm/send
+*Push 발송
+ 
+URL : https://fcm.googleapis.com/fcm/send
+
 header : 
 "Content-Type": "application/json",
 "Content-Length": parseInt(body.length),
