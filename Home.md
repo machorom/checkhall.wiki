@@ -14,3 +14,9 @@ $ react-native run-android
 $ react-native log-android
    - 코드의 console.log에 찍힌 로그를 확인하기 위해 실행 한다.
 
+
+
+======================================
+** Android relase 설정 
+keytool -genkey -v -keystore checkhall-release-key.keystore -alias checkhall-key-alias -keyalg RSA -keysize 2048 -validity 10000
+keypass : 20170605
