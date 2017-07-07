@@ -17,9 +17,12 @@ $ react-native log-android
 
 
 ======================================
+
 ** Android relase 설정 
+
 keytool -genkey -v -keystore checkhall-release-key.keystore -alias checkhall-key-alias -keyalg RSA -keysize 2048 -validity 10000
 keypass : 20170605
 
 ======================================
+
 테스트 계정은 machorom@gmail.com /1234
