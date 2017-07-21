@@ -23,6 +23,11 @@ $ react-native log-android
 keytool -genkey -v -keystore checkhall-release-key.keystore -alias checkhall-key-alias -keyalg RSA -keysize 2048 -validity 10000
 keypass : 20170605
 
+** apk 패키지 만들기 
+경로는 D:\code\react\checkhall\android\app\build\outputs\apk
+react-native run-android --variant=release
+
+
 ======================================
 
 테스트 계정은 machorom@gmail.com /1234
