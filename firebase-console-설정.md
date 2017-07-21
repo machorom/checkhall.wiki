@@ -34,8 +34,11 @@ header :
 
 
 body:(url link가 있는경우 )
-{ "to": "cCEVH--LDiE:APA91bFWeC5a-LuPhpAtneVXWZJKT0vqUdq1uPrhkPFF_8g-3dfCzpNBYYCoQkZUUWnCzFWZ_jN7_V1M1WixmiJzPHCISREPsHR_Iv85Gs2GY05AYtb9iEDXkC0Rksl03hQY7c0rsIrj", "data":{ "title": "title test11", "body": "content test22" , "click_action": "http://www.checkhall.com/member"  } }
+{ "to": "cCEVH--LDiE:APA91bFWeC5a-LuPhpAtneVXWZJKT0vqUdq1uPrhkPFF_8g-3dfCzpNBYYCoQkZUUWnCzFWZ_jN7_V1M1WixmiJzPHCISREPsHR_Iv85Gs2GY05AYtb9iEDXkC0Rksl03hQY7c0rsIrj", "data":{ "title": "title test44", "body": "content test44" , "click_action": "http://www.checkhall.com/member" }, "notification":{ "title": "title test33", "body": "content test33" , "click_action": "fcm.ACTION.HELLO" } }
+
+body:(url link가 없는경우 )
+{ "to": "cCEVH--LDiE:APA91bFWeC5a-LuPhpAtneVXWZJKT0vqUdq1uPrhkPFF_8g-3dfCzpNBYYCoQkZUUWnCzFWZ_jN7_V1M1WixmiJzPHCISREPsHR_Iv85Gs2GY05AYtb9iEDXkC0Rksl03hQY7c0rsIrj", "data":{ "title": "title test44", "body": "content test44" }, "notification":{ "title": "title test33", "body": "content test33" , "click_action": "fcm.ACTION.HELLO" } }
 
 
-body:(url link가 있는경우 )
-{ "to": "cCEVH--LDiE:APA91bFWeC5a-LuPhpAtneVXWZJKT0vqUdq1uPrhkPFF_8g-3dfCzpNBYYCoQkZUUWnCzFWZ_jN7_V1M1WixmiJzPHCISREPsHR_Iv85Gs2GY05AYtb9iEDXkC0Rksl03hQY7c0rsIrj", "data":{ "title": "title test11", "body": "content test22" , "click_action": "http://www.checkhall.com/member"  } }
+** data /  notification section의 title, body는 동일한 값을 사용하시면 됩니다. 
+FCM이 app이 background와 foreground 상황에 따라 push방식이 다르게 설계되어 있네요..
