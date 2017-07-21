@@ -15,7 +15,7 @@ https://console.firebase.google.com/
 
 
 *Push 발송
- 
+메뉴얼 :https://firebase.google.com/docs/cloud-messaging/send-message?hl=ko#http_post_request
 URL : https://fcm.googleapis.com/fcm/send
 
 header : 
