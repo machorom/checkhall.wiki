@@ -11,6 +11,7 @@ check hall Project는 react-native 프로젝트로 기본적으로 Atom 을 이�
    - 실행하기전 android emulator가 실행되어 있어야 한다.
    - 소스받은 경로에서 실행한다.  
 > $ react-native run-android
+
 > $ react-native log-android
    - 코드의 console.log에 찍힌 로그를 확인하기 위해 실행 한다.
 
